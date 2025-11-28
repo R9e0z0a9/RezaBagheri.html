@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>ماشین حساب ساده</title>
+</head>
+<body>
+
+<h3>ماشین حساب ساده</h3>
+
+عدد اول:
+<input type="number" id="num1"><br><br>
+
+عدد دوم:
+<input type="number" id="num2"><br><br>
+
+<button onclick="jam()">جمع</button>
+<button onclick="tafriq()">تفریق</button>
+<button onclick="zarb()">ضرب</button>
+<button onclick="taghsim()">تقسیم</button>
+
+<p>نتیجه: <span id="result"></span></p>
+
+<script>
+    function jam() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        document.getElementById("result").innerHTML = a + b;
+    }
+
+    function tafriq() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        document.getElementById("result").innerHTML = a - b;
+    }
+
+    function zarb() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        document.getElementById("result").innerHTML = a * b;
+    }
+
+    function taghsim() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        if (b === 0) {
+            document.getElementById("result").innerHTML = "تقسیم بر صفر ممکن نیست";
+        } else {
+            document.getElementById("result").innerHTML = a / b;
+        }
+    }
+</script>
+
+</body>
+</html>
